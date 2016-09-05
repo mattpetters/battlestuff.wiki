@@ -1,16 +1,16 @@
 #Game Objects
 
--Player
--NPC
--Court
--CourtTile
--PlayerStats
+- Player
+- NPC
+- Court
+- CourtTile
+- PlayerStats
 
 
 #Mechanics
--Move indicator
+- Move indicator
 
 #Style
--Player playing phone game
--Funny not serious dialog/style
--NPCs say funny stuff
+- Player playing phone game
+- Funny not serious dialog/style
+- NPCs say funny stuff
