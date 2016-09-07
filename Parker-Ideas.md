@@ -1,3 +1,4 @@
+@ParkerCThompson
 Basic Class Types based from starting Organic (Normal) Battlestuff Blob w/ Dmg reduction and additions.
 
 Organic: -10% vs T / +5% vs E / L / C / G
